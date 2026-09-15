@@ -21,7 +21,7 @@
         body {
             font-family: Arial, Helvetica, sans-serif;
             line-height: 1.6;
-            color: #243447;
+            color: #242424;
             background-color: #f7f9fc;
         }
 
@@ -58,7 +58,7 @@
             gap: 12px;
             font-size: 1.3rem;
             font-weight: bold;
-            color: #173f5f;
+            color: #111000;
         }
 
         .logo img {
@@ -76,7 +76,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #607d94;
+            color: #333333;
             font-size: 11px;
             text-align: center;
         }
@@ -94,14 +94,14 @@
         }
 
         .nav-links a:hover {
-            color: #1677b8;
+            color: #16b877;
         }
 
         .hero {
             background:
                 linear-gradient(
-                    rgba(23, 63, 95, 0.88),
-                    rgba(23, 63, 95, 0.88)
+                    rgba(2, 6, 9, 0.88),
+                    rgba(2, 6, 9, 0.88)
                 ),
                 url("https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Owl_moth_%28Automeris_belti_belti%29.jpg/960px-Owl_moth_%28Automeris_belti_belti%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?auto=format&fit=crop&w=1800&q=80");
 
@@ -139,7 +139,7 @@
             display: inline-block;
             padding: 13px 26px;
             background: #f4b942;
-            color: #173f5f;
+            color: #171717;
             border-radius: 6px;
             font-weight: bold;
             transition: all 0.3s ease;
@@ -161,7 +161,7 @@
 
         .section-title h2 {
             font-size: 2.4rem;
-            color: #173f5f;
+            color: #171717;
             margin-bottom: 12px;
         }
 
@@ -184,7 +184,7 @@
 
         .mission-text h3 {
             font-size: 1.8rem;
-            color: #173f5f;
+            color: #171717;
             margin-bottom: 18px;
         }
 
@@ -247,7 +247,7 @@
         }
 
         .contact-card h3 {
-            color: #173f5f;
+            color: #171717;
             margin-bottom: 10px;
         }
 
@@ -256,7 +256,7 @@
         }
 
         .contact-card a {
-            color: #1677b8;
+            color: #16b877;
         }
 
         .contact-card a:hover {
@@ -285,12 +285,12 @@
 
         .calendar-header h3 {
             font-size: 1.5rem;
-            color: #173f5f;
+            color: #171717;
         }
 
         .calendar-button {
             border: none;
-            background: #173f5f;
+            background: #171717;
             color: white;
 
             width: 40px;
@@ -305,7 +305,7 @@
         }
 
         .calendar-button:hover {
-            background: #1677b8;
+            background: #16b877;
         }
 
         .calendar-days,
@@ -352,9 +352,9 @@
         }
 
         .calendar-date.today {
-            background: #173f5f;
+            background: #171717;
             color: white;
-            border-color: #173f5f;
+            border-color: #171717;
             font-weight: bold;
         }
 
@@ -367,7 +367,7 @@
         }
 
         footer {
-            background: #173f5f;
+            background: #171717;
             color: white;
             padding: 35px 0;
             text-align: center;
@@ -377,6 +377,209 @@
             opacity: 0.85;
             font-size: 0.9rem;
         }
+
+        .flyers-section {
+    background: #ffffff;
+}
+
+.flyers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.flyer-card {
+    background: #f7f9fc;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flyer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.flyer-preview {
+    background: #eef4f8;
+    padding: 20px;
+    text-align: center;
+}
+
+.flyer-preview img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.flyer-info {
+    padding: 25px;
+}
+
+.flyer-info h3 {
+    color: #171717;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.flyer-info p {
+    color: #687684;
+    margin-bottom: 20px;
+}
+
+.flyer-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.flyer-button {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #171717;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.flyer-button:hover {
+    background: #1677b8;
+}
+
+.flyer-button.download {
+    background: #f4b942;
+    color: #171717;
+}
+
+.flyer-button.download:hover {
+    background: #ffffff;
+    outline: 2px solid #f4b942;
+}
+
+.printing-info {
+    margin-top: 20px;
+    padding: 18px;
+    background: #e8f3fa;
+    border-left: 4px solid #1677b8;
+    border-radius: 6px;
+}
+
+.printing-info h4 {
+    color: #173f5f;
+    margin-bottom: 8px;
+}
+
+.printing-info ul {
+    padding-left: 20px;
+    color: #536372;
+}
+/* =========================
+   FLYERS SECTION
+========================= */
+
+.flyers-section {
+    background: #ffffff;
+}
+
+.flyers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.flyer-card {
+    background: #f7f9fc;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flyer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.flyer-preview {
+    background: #eef4f8;
+    padding: 20px;
+    text-align: center;
+}
+
+.flyer-preview img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.flyer-info {
+    padding: 25px;
+}
+
+.flyer-info h3 {
+    color: #173f5f;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.flyer-info p {
+    color: #687684;
+    margin-bottom: 20px;
+}
+
+.flyer-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.flyer-button {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #173f5f;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.flyer-button:hover {
+    background: #1677b8;
+}
+
+.flyer-button.download {
+    background: #f4b942;
+    color: #173f5f;
+}
+
+.flyer-button.download:hover {
+    background: #ffffff;
+    outline: 2px solid #f4b942;
+}
+
+.printing-info {
+    margin-top: 20px;
+    padding: 18px;
+    background: #e8f3fa;
+    border-left: 4px solid #1677b8;
+    border-radius: 6px;
+}
+
+.printing-info h4 {
+    color: #173f5f;
+    margin-bottom: 8px;
+}
+
+.printing-info ul {
+    padding-left: 20px;
+    color: #536372;
+}
 
  /* made it work on the phone */
 
@@ -516,8 +719,7 @@
                 <h2>About Our Mission</h2>
 
                 <p>
-                    Learn more about who we are, what we believe,
-                    and the difference we hope to make.
+                    Charlotte Food and Beverage United is a grassroots union made up of culinary and bar workers fighting for better condition across the industry. Get in contact with us and an Organizer will reach out to you to help you and your coworkers fight for your fair share.
                 </p>
 
             </div>
@@ -527,18 +729,19 @@
 
               <div class="mission-text">
 
-                    <h3>Our Mission</h3>
+                    <h3>Our Success Stories</h3>
 
                 <p>
-                        Sample text asopdi jkasoidj asoidj asoidjiaskodj aoisdjasoi djasoidj asoidj asoidjasoi djasoidj asoidjasoidj asoidj aosidjoais jdoiasdjoaisjdoiasjoiasjdoiasjdoiasjdoiasjdoiasdoiasj
+                    Getting security for late night workers.
                   </p>
 
                     <p>
-                      second paragraph of sample text yippee ky yes
+                        Getting reasonable scheduling practices.
                   </p>
 
                   <p>
-                  me when i the sample text the text the sample and the text and the text&gt;?</p>
+                    Educating workers on their rights and how to organize.
+                  </p>
 
                 </div>
 
@@ -629,6 +832,153 @@
         </div>
 
     </section>
+
+    <section class="flyers-section" id="flyers">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Flyers & Resources</h2>
+
+            <p>
+                Download and share our flyers in your workplace,
+                around your community, or wherever they can help
+                spread the word.
+            </p>
+
+        </div>
+
+
+        <div class="flyers-grid">
+
+
+            <!-- FLYER 1 -->
+
+            <div class="flyer-card">
+
+                <div class="flyer-preview">
+
+                    <img
+                        src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cat_playing_with_a_lizard.jpg/1920px-Cat_playing_with_a_lizard.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20180510100606"
+                        alt="CFBU organizing flyer"
+                    >
+
+                </div>
+
+                <div class="flyer-info">
+
+                    <h3>Organizing Flyer</h3>
+
+                    <p>
+                        wawwaawwaawawaw
+                    </p>
+
+                    <div class="flyer-buttons">
+
+                        <a
+                            href="flyers/organizing-flyer.pdf"
+                            target="_blank"
+                            class="flyer-button"
+                        >
+                            View Flyer
+                        </a>
+
+                        <a
+                            href="flyers/organizing-flyer.pdf"
+                            download
+                            class="flyer-button download"
+                        >
+                            Download PDF
+                        </a>
+
+                    </div>
+
+                    <div class="printing-info">
+
+                        <h4>Recommended Printing</h4>
+
+                        <ul>
+                            <li>8.5 × 11 inch paper</li>
+                            <li>Color printing recommended</li>
+                            <li>Print at 100% / actual size</li>
+                            <li>Single-sided</li>
+                            <li>Standard or bright white paper</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FLYER 2 -->
+
+            <div class="flyer-card">
+
+                <div class="flyer-preview">
+
+                    <img
+                        src="flyers/event-flyer.jpg"
+                        alt="CFBU event flyer"
+                    >
+
+                </div>
+
+                <div class="flyer-info">
+
+                    <h3>Upcoming Event</h3>
+
+                    <p>
+                        Share this flyer to help spread the word
+                        about upcoming CFBU events and meetings.
+                    </p>
+
+                    <div class="flyer-buttons">
+
+                        <a
+                            href="flyers/event-flyer.pdf"
+                            target="_blank"
+                            class="flyer-button"
+                        >
+                            View Flyer
+                        </a>
+
+                        <a
+                            href="flyers/event-flyer.pdf"
+                            download
+                            class="flyer-button download"
+                        >
+                            Download PDF
+                        </a>
+
+                    </div>
+
+                    <div class="printing-info">
+
+                        <h4>Recommended Printing</h4>
+
+                        <ul>
+                            <li>8.5 × 11 inch paper</li>
+                            <li>Color printing recommended</li>
+                            <li>Print at 100% / actual size</li>
+                            <li>Single-sided</li>
+                            <li>Standard or bright white paper</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
 
     <section class="calendar-section" id="calendar">
 
