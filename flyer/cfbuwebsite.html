@@ -1,0 +1,1253 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CFBU</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #242424;
+            background-color: #f7f9fc;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: #ffffff;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #111000;
+        }
+
+        .logo img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .logo-placeholder {
+            width: 55px;
+            height: 55px;
+            border-radius: 8px;
+            background: #e8eef5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #333333;
+            font-size: 11px;
+            text-align: center;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: #34495e;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #16b877;
+        }
+
+        .hero {
+            background:
+                linear-gradient(
+                    rgba(2, 6, 9, 0.88),
+                    rgba(2, 6, 9, 0.88)
+                ),
+                url("images/hero.png");
+
+            background-size: cover;
+            background-position: center;
+
+            min-height: 500px;
+
+            display: flex;
+            align-items: center;
+            text-align: center;
+
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.4rem, 6vw, 4.5rem);
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin: 0 auto 30px;
+            opacity: 0.95;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 26px;
+            background: #f4b942;
+            color: #171717;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .button:hover {
+            background: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.4rem;
+            color: #171717;
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+            color: #687684;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .mission-section {
+            background: #ffffff;
+        }
+
+        .mission-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .mission-text h3 {
+            font-size: 1.8rem;
+            color: #171717;
+            margin-bottom: 18px;
+        }
+
+        .mission-text p {
+            margin-bottom: 18px;
+            color: #536372;
+        }
+
+        .mission-image {
+            min-height: 350px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .mission-image img {
+            width: 100%;
+            height: 100%;
+            min-height: 350px;
+            object-fit: cover;
+        }
+
+        .contact-section {
+            background: #eef4f8;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .contact-card {
+            background: #ffffff;
+            padding: 15px 10px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #e8f3fa;
+            color: #1677b8;
+
+            border-radius: 50%;
+            font-size: 25px;
+        }
+
+        .contact-card h3 {
+            color: #171717;
+            margin-bottom: 10px;
+        }
+
+        .contact-card p {
+            color: #687684;
+        }
+
+        .contact-card a {
+            color: #16b877;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        .calendar-section {
+            background: #ffffff;
+        }
+
+        .calendar-wrapper {
+            max-width: 850px;
+            margin: auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            padding: 30px;
+        }
+
+        .calendar-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 25px;
+        }
+
+        .calendar-header h3 {
+            font-size: 1.5rem;
+            color: #171717;
+        }
+
+        .calendar-button {
+            border: none;
+            background: #171717;
+            color: white;
+
+            width: 40px;
+            height: 40px;
+
+            border-radius: 6px;
+            cursor: pointer;
+
+            font-size: 18px;
+
+            transition: background 0.3s ease;
+        }
+
+        .calendar-button:hover {
+            background: #16b877;
+        }
+
+        .calendar-days,
+        .calendar-dates {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 8px;
+        }
+
+        .calendar-days {
+            margin-bottom: 8px;
+        }
+
+        .calendar-days div {
+            text-align: center;
+            font-weight: bold;
+            color: #687684;
+            padding: 10px 0;
+            font-size: 0.9rem;
+        }
+
+        .calendar-date {
+            min-height: 70px;
+            border: 1px solid #e5e9ed;
+            border-radius: 6px;
+            padding: 8px;
+
+            color: #34495e;
+            background: #fafcfd;
+
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .calendar-date:hover {
+            background: #e8f3fa;
+            border-color: #1677b8;
+        }
+
+        .calendar-date.empty {
+            background: transparent;
+            border: none;
+            cursor: default;
+        }
+
+        .calendar-date.today {
+            background: #171717;
+            color: white;
+            border-color: #171717;
+            font-weight: bold;
+        }
+
+        .event-dot {
+            width: 6px;
+            height: 6px;
+            background: #f4b942;
+            border-radius: 50%;
+            margin-top: 7px;
+        }
+
+        footer {
+            background: #171717;
+            color: white;
+            padding: 35px 0;
+            text-align: center;
+        }
+
+        footer p {
+            opacity: 0.85;
+            font-size: 0.9rem;
+        }
+
+        .flyers-section {
+    background: #ffffff;
+}
+
+.flyers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.flyer-card {
+    background: #f7f9fc;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flyer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.flyer-preview {
+    background: #eef4f8;
+    padding: 20px;
+    text-align: center;
+}
+
+.flyer-preview img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.flyer-info {
+    padding: 25px;
+}
+
+.flyer-info h3 {
+    color: #171717;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.flyer-info p {
+    color: #687684;
+    margin-bottom: 20px;
+}
+
+.flyer-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.flyer-button {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #171717;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.flyer-button:hover {
+    background: #1677b8;
+}
+
+.flyer-button.download {
+    background: #f4b942;
+    color: #171717;
+}
+
+.flyer-button.download:hover {
+    background: #ffffff;
+    outline: 2px solid #f4b942;
+}
+
+.printing-info {
+    margin-top: 20px;
+    padding: 18px;
+    background: #e8f3fa;
+    border-left: 4px solid #1677b8;
+    border-radius: 6px;
+}
+
+.printing-info h4 {
+    color: #173f5f;
+    margin-bottom: 8px;
+}
+
+.printing-info ul {
+    padding-left: 20px;
+    color: #536372;
+}
+
+.flyers-section {
+    background: #ffffff;
+}
+
+.flyers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.flyer-card {
+    background: #f7f9fc;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flyer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.flyer-preview {
+    background: #eef4f8;
+    padding: 20px;
+    text-align: center;
+}
+
+.flyer-preview img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.flyer-info {
+    padding: 25px;
+}
+
+.flyer-info h3 {
+    color: #173f5f;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.flyer-info p {
+    color: #687684;
+    margin-bottom: 20px;
+}
+
+.flyer-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.flyer-button {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #173f5f;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.flyer-button:hover {
+    background: #1677b8;
+}
+
+.flyer-button.download {
+    background: #f4b942;
+    color: #173f5f;
+}
+
+.flyer-button.download:hover {
+    background: #ffffff;
+    outline: 2px solid #f4b942;
+}
+
+.printing-info {
+    margin-top: 20px;
+    padding: 18px;
+    background: #e8f3fa;
+    border-left: 4px solid #1677b8;
+    border-radius: 6px;
+}
+
+.printing-info h4 {
+    color: #173f5f;
+    margin-bottom: 8px;
+}
+
+.printing-info ul {
+    padding-left: 20px;
+    color: #536372;
+}
+
+ /* made it work on the phone */
+
+        @media (max-width: 800px) {
+
+            .navbar {
+                flex-direction: column;
+                padding: 15px 0;
+            }
+
+            .nav-links {
+                gap: 18px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .mission-content {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .hero {
+                min-height: 450px;
+            }
+
+            .calendar-wrapper {
+                padding: 15px;
+            }
+
+            .calendar-date {
+                min-height: 55px;
+                font-size: 0.85rem;
+            }
+        }
+
+        @media (max-width: 500px) {
+
+            .nav-links {
+                font-size: 0.9rem;
+            }
+
+            .calendar-days div {
+                font-size: 0.75rem;
+            }
+
+            .calendar-date {
+                min-height: 45px;
+                padding: 5px;
+            }
+
+            .event-dot {
+                display: none;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="container navbar">
+
+            <a href="#home" class="logo">
+
+                <div class="logo">
+                   <img 
+						src="../cfbu-website/images/logo.png" 
+						alt="Our logo" >			   
+                </div>
+
+                <span>Charlotte Food & Beverage United</span>
+
+            </a>
+
+            <nav>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="#home">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="#mission">Our Mission</a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">Contact</a>
+                    </li>
+
+                    <li>
+                        <a href="#calendar">Calendar</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <a href="#mission" class="button">
+                Learn about what we do
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="mission-section" id="mission">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>About Our Mission</h2>
+
+                <p>
+                    Charlotte Food and Beverage United is a grassroots union made up of culinary and bar workers fighting for better condition across the industry. Get in contact with us and an Organizer will reach out to you to help you and your coworkers fight for your fair share.
+                </p>
+
+            </div>
+
+
+            <div class="mission-content">
+
+              <div class="mission-text">
+
+                    <h3>Our Success Stories</h3>
+
+                <p>
+                    Getting security for late night workers.
+                  </p>
+
+                    <p>
+                        Getting reasonable scheduling practices.
+                  </p>
+
+                  <p>
+                    Educating workers on their rights and how to organize.
+                  </p>
+
+                </div>
+
+
+                <div class="mission-image">
+
+                    <img
+                        src="images/peopleworking.png"
+                        alt="People working together in the community"
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="contact-section" id="contact">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Contact Us</h2>
+
+                <p>
+                    We'd love to hear from you. Reach out using
+                    any of the options below.
+                </p>
+
+            </div>
+
+
+            <div class="contact-grid">
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        ?
+                    </div>
+
+                    <h3>Email List</h3>
+
+                    <p>
+                        <a href="https://actionnetwork.org/forms/sign-up-for-our-email-list-69?source=direct_link&">
+                            Sign up for our email updates!
+                        </a>
+                    </p>
+
+                </div>
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        ✉
+                    </div>
+
+                    <h3>Email</h3>
+
+                    <p>
+                        <a href="mailto:cltfbu@proton.me">
+                            Shoot us an email!
+                        </a>
+                    </p>
+
+                </div>
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        📷
+                    </div>
+
+                    <h3>Instagram</h3>
+
+                    <p>
+                        <a href="https://www.instagram.com/cltfbu/">
+                            Follow our Instagram!
+                        </a>
+                    </p>
+
+                </div>
+
+                 <div class="contact-card">
+
+                    <div class="contact-icon">
+                        $
+                    </div>
+
+                    <h3>Donations</h3>
+
+                    <p>
+                        <a href="https://actionnetwork.org/donate/cltfbu?source=direct_link&">
+                            Support our work!
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="flyers-section" id="flyers">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Flyers & Resources</h2>
+
+            <p>
+                Download and share our flyers in your workplace,
+                around your community, or wherever they can help
+                spread the word.
+            </p>
+
+        </div>
+
+
+        <div class="flyers-grid">
+
+
+            <!-- FLYER 1 -->
+
+            <div class="flyer-card">
+
+                <div class="flyer-preview">
+
+                    <img
+                        src="images/flyer1.png"
+                        alt="CFBU organizing flyer"
+                    >
+
+                </div>
+
+                <div class="flyer-info">
+
+                    <h3>Organizing Flyer</h3>
+
+                    <p>
+                        wawwaawwaawawaw
+                    </p>
+
+                    <div class="flyer-buttons">
+
+                        <a
+                            href="flyer/flyer1.pdf"
+                            target="_blank"
+                            class="flyer-button"
+                        >
+                            View Flyer
+                        </a>
+
+                        <a
+                            href="flyer/flyer1.pdf"
+                            download
+                            class="flyer-button download"
+                        >
+                            Download PDF
+                        </a>
+
+                    </div>
+
+                    <div class="printing-info">
+
+                        <h4>Recommended Printing</h4>
+
+                        <ul>
+                            <li>8.5 × 11 inch paper</li>
+                            <li>Color printing recommended</li>
+                            <li>Print at 100% / actual size</li>
+                            <li>Single-sided</li>
+                            <li>Standard or bright white paper</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FLYER 2 -->
+
+            <div class="flyer-card">
+
+                <div class="flyer-preview">
+
+                    <img
+                        src="flyer/flyer2.png"
+                        alt="CFBU event flyer"
+                    >
+
+                </div>
+
+                <div class="flyer-info">
+
+                    <h3>Upcoming Event</h3>
+
+                    <p>
+                        Share this flyer to help spread the word
+                        about upcoming CFBU events and meetings.
+                    </p>
+
+                    <div class="flyer-buttons">
+
+                        <a
+                            href="flyer/flyer2.pdf"
+                            target="_blank"
+                            class="flyer-button"
+                        >
+                            View Flyer
+                        </a>
+
+                        <a
+                            href="flyer/flyer2.pdf"
+                            download
+                            class="flyer-button download"
+                        >
+                            Download PDF
+                        </a>
+
+                    </div>
+
+                    <div class="printing-info">
+
+                        <h4>Recommended Printing</h4>
+
+                        <ul>
+                            <li>8.5 × 11 inch paper</li>
+                            <li>Color printing recommended</li>
+                            <li>Print at 100% / actual size</li>
+                            <li>Single-sided</li>
+                            <li>Standard or bright white paper</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+    <section class="calendar-section" id="calendar">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>CFBU Calendar</h2>
+
+                <p>
+                    See upcoming events, meetings, and important dates.
+                </p>
+
+            </div>
+
+
+            <div class="calendar-wrapper">
+
+                <div class="calendar-header">
+
+                    <button
+                        class="calendar-button"
+                        id="previousMonth"
+                        aria-label="Previous month">
+                        ‹
+                    </button>
+
+
+                    <h3 id="monthYear"></h3>
+
+
+                    <button
+                        class="calendar-button"
+                        id="nextMonth"
+                        aria-label="Next month">
+                        ›
+                    </button>
+
+                </div>
+
+                <div class="calendar-days">
+
+                    <div>Sun</div>
+                    <div>Mon</div>
+                    <div>Tue</div>
+                    <div>Wed</div>
+                    <div>Thu</div>
+                    <div>Fri</div>
+                    <div>Sat</div>
+
+                </div>
+
+                <div
+                    class="calendar-dates"
+                    id="calendarDates">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+                Footer
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================
+         CALENDAR SCRIPT!!! YAY
+    ========================== -->
+
+    <script>
+
+        const monthYear =
+            document.getElementById("monthYear");
+
+        const calendarDates =
+            document.getElementById("calendarDates");
+
+        const previousMonth =
+            document.getElementById("previousMonth");
+
+        const nextMonth =
+            document.getElementById("nextMonth");
+
+
+        let currentDate = new Date();
+
+        const events = {
+
+            "2026-08-22": "Benefit Show",
+
+        };
+
+
+        function renderCalendar() {
+
+            const year =
+                currentDate.getFullYear();
+
+            const month =
+                currentDate.getMonth();
+
+
+            const monthNames = [
+                "January",
+                "February",
+                "March",
+                "April",
+                "May",
+                "June",
+                "July",
+                "August",
+                "September",
+                "October",
+                "November",
+                "December"
+            ];
+
+
+            monthYear.textContent =
+                `${monthNames[month]} ${year}`;
+
+
+            calendarDates.innerHTML = "";
+
+
+            const firstDay =
+                new Date(year, month, 1).getDay();
+
+
+            const daysInMonth =
+                new Date(year, month + 1, 0).getDate();
+
+
+
+            for (let i = 0; i < firstDay; i++) {
+
+                const emptyDate =
+                    document.createElement("div");
+
+                emptyDate.classList.add(
+                    "calendar-date",
+                    "empty"
+                );
+
+                calendarDates.appendChild(emptyDate);
+
+            }
+
+
+            for (let day = 1; day <= daysInMonth; day++) {
+
+                const dateElement =
+                    document.createElement("div");
+
+                dateElement.classList.add(
+                    "calendar-date"
+                );
+
+
+                const dayNumber =
+                    document.createElement("div");
+
+                dayNumber.textContent = day;
+
+
+                dateElement.appendChild(dayNumber);
+
+                const today = new Date();
+
+                if (
+                    day === today.getDate() &&
+                    month === today.getMonth() &&
+                    year === today.getFullYear()
+                ) {
+
+                    dateElement.classList.add("today");
+
+                }
+
+                const eventDate =
+                    `${year}-${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+
+                if (events[eventDate]) {
+
+                    const eventDot =
+                        document.createElement("div");
+
+                    eventDot.classList.add(
+                        "event-dot"
+                    );
+
+                    dateElement.appendChild(
+                        eventDot
+                    );
+
+                    dateElement.title =
+                        events[eventDate];
+
+
+                    dateElement.addEventListener(
+                        "click",
+                        () => {
+
+                            alert(
+                                `${monthNames[month]} ${day}, ${year}\n\n${events[eventDate]}`
+                            );
+
+                        }
+                    );
+
+                }
+
+
+                calendarDates.appendChild(
+                    dateElement
+                );
+
+            }
+
+        }
+
+        previousMonth.addEventListener(
+            "click",
+            () => {
+
+                currentDate.setMonth(
+                    currentDate.getMonth() - 1
+                );
+
+                renderCalendar();
+
+            }
+        );
+
+        nextMonth.addEventListener(
+            "click",
+            () => {
+
+                currentDate.setMonth(
+                    currentDate.getMonth() + 1
+                );
+
+                renderCalendar();
+
+            }
+        );
+
+        renderCalendar();
+
+    </script>
+
+</body>
+</html>
